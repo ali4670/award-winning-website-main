@@ -1,3 +1,5 @@
+![Project banner](./assets/banner.svg)
+
 <div align="center">
   <br />
     <a href="https://youtu.be/zA9r5zTllx4" target="_blank">
